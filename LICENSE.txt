@@ -1,0 +1,1 @@
+This starter project is provided for learning and prototyping. Review and adapt it before commercial production use.
